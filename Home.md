@@ -9,18 +9,18 @@ Open up a browser then input http://localhost:9100 in the address bar.  You shou
 
 By Default the first table on the table list is selected, and the items are displayed on the right side panel
 
-See ![](https://drive.google.com/open?id=0B9UUqoBOALwrT0I0VzNidVJpSDg)
+See ![](http://res.cloudinary.com/simplymequeeny/image/upload/v1488688243/figure_1_v0m9ze.png)
 
 ## To View Records in a Table
 By default the 'Items' tab is selected and the records are shown on the right panel.
 
 ## To View Table Description
 click the 'Details' tab on top of the table.
-![](https://drive.google.com/open?id=0B9UUqoBOALwrNnlxQjQyVWhabXc)
+![](http://res.cloudinary.com/simplymequeeny/image/upload/v1488688243/figure_2_bhghng.png)
 
 ## To View A Record
 Double click a record on the table to see the record in a JSON tree format.
-![](https://drive.google.com/open?id=0B9UUqoBOALwrSkNLNF84NE5CUkk)
+![](http://res.cloudinary.com/simplymequeeny/image/upload/v1488688243/figure_3_jd617x.png)
 
 For issues/feedback/whatever, please log in the [issues](../issues) tab.
 
