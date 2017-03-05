@@ -12,7 +12,7 @@ By Default the first table on the table list is selected, and the items are disp
 See ![](http://res.cloudinary.com/simplymequeeny/image/upload/v1488688243/figure_1_v0m9ze.png)
 
 ## To View Records in a Table
-By default the 'Items' tab is selected and the records are shown on the right panel.
+By default the first table on the table list is selected and the records are shown on the right panel.
 
 ## To View Table Description
 click the 'Details' tab on top of the table.
